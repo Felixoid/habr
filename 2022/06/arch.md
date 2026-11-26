@@ -46,6 +46,7 @@ en_US.UTF-8 UTF-8
 ru_RU.UTF-8 UTF-8
 ```
 
+11. Continue
     - `/etc/locale.conf`:
 
 ```
@@ -53,6 +54,7 @@ LANG=en_DK.UTF-8
 LC_TIME=en_IE.UTF-8
 ```
 
+11. Continue
     - `locale-gen`
     - `/etc/hostname`
     - fill `/etc/mkinitcpio.conf`:`HOOKS`:
